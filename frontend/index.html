@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>AVERT - Central Response Platform | Jashore, Bangladesh</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="static/style.css" />
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1>🔥 AVERT - Central Response Platform | Jashore, Bangladesh</h1>
+                <div class="status-indicator">
+                    <span class="status-dot" id="connectionStatus"></span>
+                    <span id="connectionText">Connecting...</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="sidebar">
+                <div class="sidebar-section">
+                    <h2>Active Alerts</h2>
+                    <div id="alertsList" class="alerts-list">
+                        <!-- Alerts will be dynamically added here -->
+                    </div>
+                </div>
+                
+                <div class="sidebar-section">
+                    <h2>Controls</h2>
+                    <button id="testAlertBtn" class="btn btn-primary">Simulate Alert</button>
+                    <button id="clearAlertsBtn" class="btn btn-secondary">Clear Map</button>
+                    <button id="clearServerAlertsBtn" class="btn btn-secondary">Clear Alerts (Server)</button>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <div id="map"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="static/app.js?v=3"></script>
+</body>
+</html>
+
